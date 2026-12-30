@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e79a7"/>
+      <stop offset="65%" stop-color="#e7a977"/>
+      <stop offset="100%" stop-color="#f6d5a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#sky)"/>
+  <g fill="#fff8ef" opacity="0.9">
+    <circle cx="14" cy="50" r="9"/>
+    <circle cx="25" cy="48" r="11"/>
+    <circle cx="38" cy="50" r="10"/>
+    <circle cx="51" cy="49" r="9"/>
+  </g>
+  <g transform="translate(32 27)">
+    <path d="M-17 -3 L-22 -8 L-15 -5 Z" fill="#c85a48"/>
+    <path d="M-17 3 L-22 8 L-15 5 Z" fill="#c85a48"/>
+    <ellipse cx="1" cy="0" rx="19" ry="8.5" fill="#fdf6e9"/>
+    <path d="M-17.5 0 Q1 -3 19.5 0 Q1 3 -17.5 0 Z" fill="#c85a48"/>
+    <rect x="-5" y="8" width="10" height="4" rx="1.5" fill="#6b4b35"/>
+    <rect x="-3" y="9" width="2.2" height="1.8" rx="0.4" fill="#ffd98e"/>
+    <rect x="0.8" y="9" width="2.2" height="1.8" rx="0.4" fill="#ffd98e"/>
+  </g>
+</svg>
